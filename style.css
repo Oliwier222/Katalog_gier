@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeF5;
+    color: #25243a;
+}
+
+.kontener {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+header {
+    background-color: #29264b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    color: #d6d3ed;
+}
+
+main {
+    margin-top: 25px;
+}
+
+.formularz, .lista {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+h2 {
+    color: #29264b;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccccd8;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #6554c0;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #493a9c;
+}
+
+.komunikat {
+    background-color: #d9f5df;
+    color: #216b32;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.wyszukiwarka {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.wyszukiwarka input {
+    flex: 1;
+}
+
+.wyszukiwarka button {
+    margin-top: 0;
+}
+
+.tabela {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #29264b;
+    color: white;
+}
+
+td, th {
+    padding: 12px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f3f2fa;
+}
+
+.edytuj, .anuluj {
+    display: inline-block;
+    background-color: #31865a;
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin: 3px;
+}
+
+.anuluj {
+    background-color: #777777;
+}
+
+.usun {
+    background-color: #c94343;
+    margin-top: 3px;
+}
+
+.usun:hover {
+    background-color: #a52e2e;
+}
+
+.usun-form {
+    display: inline;
+}
